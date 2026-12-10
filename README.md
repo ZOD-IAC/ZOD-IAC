@@ -13,8 +13,8 @@
 
 <br/>
 
-<img src="https://komarev.com/ghpvc/?username=YOUR_USERNAME&label=Visitors&color=7F5AF0&style=for-the-badge" alt="visitors"/>
-<a href="https://github.com/YOUR_USERNAME?tab=followers"><img src="https://img.shields.io/github/followers/YOUR_USERNAME?label=Followers&style=for-the-badge&logo=github&color=2CB67D" alt="followers"/></a>
+<img src="https://komarev.com/ghpvc/?username=ZOD-IAC&label=Visitors&color=7F5AF0&style=for-the-badge" alt="visitors"/>
+<a href="https://github.com/ZOD-IAC?tab=followers"><img src="https://img.shields.io/github/followers/ZOD-IAC?label=Followers&style=for-the-badge&logo=github&color=2CB67D" alt="followers"/></a>
 
 <br/><br/>
 
@@ -27,16 +27,16 @@
 <a id="about"></a>
 ## 🧑‍💻 About Me
 
-<img align="right" width="300" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=7F5AF0" alt="top languages"/>
+<img align="right" width="300" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ZOD-IAC&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=7F5AF0" alt="top languages"/>
 
 ```ts
 const zodiac = {
-  role:        "Full-Stack Developer",
+  role:        "Software Developer",
   basedIn:     "India 🇮🇳",
-  experience:  "1.5+ years of shipping & debugging",
-  backend:     ["Node.js", "Express", "FastAPI", "Python"],
+  experience:  "2.0+ years of shipping & debugging",
+  backend:     ["Node.js", "Express", "FastAPI", "Python" , "Django"],
   frontend:    ["React", "Next.js", "TypeScript"],
-  data:        ["MongoDB"],
+  data:        ["MongoDB", "ChromaDB", "MySql" ],
   devops:      ["Docker"],
   philosophy:  "If I can't explain it, I don't understand it yet.",
   currently:   () => "learning something new 🔁",
@@ -59,7 +59,7 @@ const zodiac = {
 TL;DR — full-stack developer who enjoys the whole journey: **API design → database → UI → container**.
 I care about code I can explain line by line, not just code that runs.
 
-👉 Fastest way to reach me: [LinkedIn](https://linkedin.com/in/YOUR_LINKEDIN) or [email](mailto:YOUR_EMAIL).
+👉 Fastest way to reach me: [LinkedIn](https://linkedin.com/in/zod-iac) or [email](mailto:harshitvarun89@gmail.com).
 
 </details>
 
@@ -190,25 +190,25 @@ Okay you win. Secret unlocked: **you're exactly the kind of curious I like.** �
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=7F5AF0&icon_color=2CB67D&include_all_commits=true&count_private=true" alt="GitHub stats"/>
-<img height="170" src="https://streak-stats.demolab.com?user=YOUR_USERNAME&theme=tokyonight&hide_border=true&background=0d1117&ring=7F5AF0&fire=2CB67D&currStreakLabel=7F5AF0" alt="streak"/>
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=ZOD-IAC&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=7F5AF0&icon_color=2CB67D&include_all_commits=true&count_private=true" alt="GitHub stats"/>
+<img height="170" src="https://streak-stats.demolab.com?user=ZOD-IAC&theme=tokyonight&hide_border=true&background=0d1117&ring=7F5AF0&fire=2CB67D&currStreakLabel=7F5AF0" alt="streak"/>
 
 <br/><br/>
 
-<img src="https://github-profile-trophy.vercel.app/?username=YOUR_USERNAME&theme=tokyonight&no-frame=true&no-bg=true&margin-w=6&row=1&column=6" alt="trophies"/>
+<img src="https://github-profile-trophy.vercel.app/?username=ZOD-IAC&theme=tokyonight&no-frame=true&no-bg=true&margin-w=6&row=1&column=6" alt="trophies"/>
 
 <br/><br/>
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=YOUR_USERNAME&theme=tokyo-night&hide_border=true&bg_color=0d1117&color=7F5AF0&line=2CB67D&point=ffffff&area=true" alt="activity graph"/>
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=ZOD-IAC&theme=tokyo-night&hide_border=true&bg_color=0d1117&color=7F5AF0&line=2CB67D&point=ffffff&area=true" alt="activity graph"/>
 
 <br/><br/>
 
 **🐍 Watch the snake eat my contributions**
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_USERNAME/output/github-contribution-grid-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_USERNAME/output/github-contribution-grid-snake.svg" />
-  <img alt="contribution snake" src="https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_USERNAME/output/github-contribution-grid-snake-dark.svg" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ZOD-IAC/ZOD-IAC/output/github-contribution-grid-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ZOD-IAC/ZOD-IAC/output/github-contribution-grid-snake.svg" />
+  <img alt="contribution snake" src="https://raw.githubusercontent.com/ZOD-IAC/ZOD-IAC/output/github-contribution-grid-snake-dark.svg" />
 </picture>
 
 </div>
@@ -230,10 +230,10 @@ Okay you win. Secret unlocked: **you're exactly the kind of curious I like.** �
 
 ## 🤝 Say Hi
 
-<a href="https://github.com/YOUR_USERNAME"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
-<a href="https://linkedin.com/in/YOUR_LINKEDIN"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-<a href="mailto:YOUR_EMAIL"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
-<a href="https://YOUR_PORTFOLIO"><img src="https://img.shields.io/badge/Portfolio-7F5AF0?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/></a>
+<a href="https://github.com/ZOD-IAC"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
+<a href="https://linkedin.com/in/zod-iac"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+<a href="mailto:harshitvarun89@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+<!-- <a href="https://YOUR_PORTFOLIO"><img src="https://img.shields.io/badge/Portfolio-7F5AF0?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/></a> -->
 
 <br/><br/>
 
